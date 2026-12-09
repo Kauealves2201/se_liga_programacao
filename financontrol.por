@@ -242,6 +242,12 @@ caso 1:
     pare
 
 
+caso 2:
+    cadastrar(2)
+    pare
+
+
+
 
 
 
