@@ -67,5 +67,53 @@ funcao cadeia obterCategoria(inteiro codigo)
 }
 
 
+funcao vazio cadastrar(inteiro tipoMovimento)
+{
+    inteiro cat
+
+    se (quantidade < 100)
+    {
+        escreva("\nDescricao: ")
+        leia(descricao[quantidade])
+
+        escreva("Valor: R$ ")
+        leia(valor[quantidade])
+
+        enquanto (valor[quantidade] <= 0)
+        {
+            escreva("Valor invalido. Digite novamente: ")
+            leia(valor[quantidade])
+        }
+
+        escreva("\n1-Alimentacao")
+        escreva("\n2-Transporte")
+        escreva("\n3-Lazer")
+        escreva("\n4-Moradia")
+        escreva("\n5-Educacao")
+        escreva("\n6-Outros")
+        escreva("\nCategoria: ")
+        leia(cat)
+
+        enquanto (cat < 1 ou cat > 6)
+        {
+            escreva("Categoria invalida: ")
+            leia(cat)
+        }
+
+        categoria[quantidade] = cat
+        tipo[quantidade] = tipoMovimento
+
+        quantidade++
+
+        escreva("\nCadastro realizado!\n")
+    }
+    senao
+    {
+        escreva("\nLimite de registros atingido!\n")
+    }
+}
+
+
+
 
  
