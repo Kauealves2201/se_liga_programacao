@@ -192,6 +192,18 @@ funcao vazio consultar()
 }
 
 
+funcao vazio relatorio()
+{
+    escreva("\n===== RELATORIO FINANCEIRO =====")
+    escreva("\nReceitas: R$ ", calcularTotal(1))
+    escreva("\nDespesas: R$ ", calcularTotal(2))
+    escreva("\nSaldo: R$ ", calcularSaldo())
+    escreva("\nMovimentacoes: ", quantidade)
+    escreva("\n================================")
+}
+
+
+
 
 
 
