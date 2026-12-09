@@ -267,6 +267,12 @@ caso 6:
     pare
 
 
+caso 7:
+    escreva("\nSaldo atual: R$ ", calcularSaldo())
+    pare
+
+
+
 
 
 
