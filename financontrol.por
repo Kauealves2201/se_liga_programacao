@@ -237,6 +237,10 @@ funcao inicio()
     }
 }
 
+caso 1:
+    cadastrar(1)
+    pare
+
 
 
 
