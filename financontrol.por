@@ -193,12 +193,29 @@ funcao vazio consultar()
 
 
 funcao vazio relatorio()
+
+funcao vazio relatorio()
 {
     escreva("\n===== RELATORIO FINANCEIRO =====")
+
     escreva("\nReceitas: R$ ", calcularTotal(1))
     escreva("\nDespesas: R$ ", calcularTotal(2))
     escreva("\nSaldo: R$ ", calcularSaldo())
-    escreva("\nMovimentacoes: ", quantidade)
+
+    se (calcularSaldo() > 0)
+    {
+        escreva("\nSituacao: Saldo positivo!")
+    }
+    senao se (calcularSaldo() < 0)
+    {
+        escreva("\nSituacao: Saldo negativo!")
+    }
+    senao
+    {
+        escreva("\nSituacao: Saldo zerado!")
+    }
+
+    escreva("\nTotal de movimentacoes: ", quantidade)
     escreva("\n================================")
 }
 
