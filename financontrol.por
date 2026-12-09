@@ -247,6 +247,11 @@ caso 2:
     pare
 
 
+caso 3:
+    listar()
+    pare
+
+
 
 
 
