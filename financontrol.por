@@ -114,6 +114,24 @@ funcao vazio cadastrar(inteiro tipoMovimento)
 }
 
 
+funcao real calcularTotal(inteiro tipoBusca)
+{
+    real total = 0
+    inteiro i
+
+    para (i = 0; i < quantidade; i++)
+    {
+        se (tipo[i] == tipoBusca)
+        {
+            total = total + valor[i]
+        }
+    }
+
+    retorne total
+}
+
+
+
 
 
  
