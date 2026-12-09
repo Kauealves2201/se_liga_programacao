@@ -159,6 +159,39 @@ funcao vazio listar()
 }
 
 
+funcao vazio consultar()
+{
+    inteiro cat
+    inteiro i
+    inteiro encontrados = 0
+
+    escreva("\nDigite a categoria de 1 a 6: ")
+    leia(cat)
+
+    se (cat >= 1 e cat <= 6)
+    {
+        para (i = 0; i < quantidade; i++)
+        {
+            se (categoria[i] == cat)
+            {
+                escreva("\n", descricao[i])
+                escreva(" - R$ ", valor[i])
+                encontrados++
+            }
+        }
+
+        se (encontrados == 0)
+        {
+            escreva("\nNenhum registro encontrado.")
+        }
+    }
+    senao
+    {
+        escreva("\nCategoria invalida!")
+    }
+}
+
+
 
 
 
