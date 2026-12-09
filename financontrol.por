@@ -252,6 +252,11 @@ caso 3:
     pare
 
 
+caso 4:
+    consultar()
+    pare
+
+
 
 
 
