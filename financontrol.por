@@ -257,6 +257,12 @@ caso 4:
     pare
 
 
+caso 5:
+    escreva("\nTotal de receitas: R$ ", calcularTotal(1))
+    pare
+
+
+
 
 
 
