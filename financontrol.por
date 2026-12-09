@@ -137,6 +137,29 @@ funcao real calcularSaldo()
 }
 
 
+funcao vazio listar()
+{
+    inteiro i
+
+    para (i = 0; i < quantidade; i++)
+    {
+        escreva("\nDescricao: ", descricao[i])
+        escreva("\nCategoria: ", obterCategoria(categoria[i]))
+        escreva("\nValor: R$ ", valor[i])
+
+        se (tipo[i] == 1)
+        {
+            escreva("\nTipo: Receita\n")
+        }
+        senao
+        {
+            escreva("\nTipo: Despesa\n")
+        }
+    }
+}
+
+
+
 
 
 
