@@ -131,6 +131,12 @@ funcao real calcularTotal(inteiro tipoBusca)
 }
 
 
+funcao real calcularSaldo()
+{
+    retorne calcularTotal(1) - calcularTotal(2)
+}
+
+
 
 
 
