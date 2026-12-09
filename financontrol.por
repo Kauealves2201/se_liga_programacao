@@ -203,6 +203,40 @@ funcao vazio relatorio()
 }
 
 
+funcao inicio()
+{
+    inteiro opcao = 0
+
+    carregarDados()
+
+    enquanto (opcao != 9)
+    {
+        escreva("\n===== FINANCONTROL =====")
+        escreva("\n1 - Cadastrar receita")
+        escreva("\n2 - Cadastrar despesa")
+        escreva("\n3 - Listar movimentacoes")
+        escreva("\n4 - Consultar categoria")
+        escreva("\n5 - Ver receitas")
+        escreva("\n6 - Ver despesas")
+        escreva("\n7 - Ver saldo")
+        escreva("\n8 - Relatorio")
+        escreva("\n9 - Sair")
+
+        escreva("\nEscolha: ")
+        leia(opcao)
+
+        escolha (opcao)
+        {
+            caso 9:
+                escreva("\nSaindo...")
+                pare
+
+            caso contrario:
+                escreva("\nOpcao em desenvolvimento.")
+        }
+    }
+}
+
 
 
 
