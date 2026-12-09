@@ -45,4 +45,27 @@ funcao vazio carregarDados()
 }
 
 
+funcao cadeia obterCategoria(inteiro codigo)
+{
+    escolha (codigo)
+    {
+        caso 1:
+            retorne "Alimentacao"
+        caso 2:
+            retorne "Transporte"
+        caso 3:
+            retorne "Lazer"
+        caso 4:
+            retorne "Moradia"
+        caso 5:
+            retorne "Educacao"
+        caso 6:
+            retorne "Outros"
+    }
+
+    retorne "Indefinida"
+}
+
+
+
  
