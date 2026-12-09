@@ -262,6 +262,12 @@ caso 5:
     pare
 
 
+caso 6:
+    escreva("\nTotal de despesas: R$ ", calcularTotal(2))
+    pare
+
+
+
 
 
 
