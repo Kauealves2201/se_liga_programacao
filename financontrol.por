@@ -272,6 +272,11 @@ caso 7:
     pare
 
 
+caso 8:
+    relatorio()
+    pare
+
+
 
 
 
